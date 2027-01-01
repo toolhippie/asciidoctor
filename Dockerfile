@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/ruby:latest@sha256:d9d861a06ef685409c1dc2d1cd5e590fce9bc8c84950fd8e508a1cc740fd47ff
+FROM ghcr.io/dockhippie/ruby:latest@sha256:816362868eae2339d5555c8ada8ab60a83a5bd655ae9e7cb980458ef07abb018
 ENTRYPOINT [""]
 
 # renovate: datasource=rubygems depName=asciidoctor
